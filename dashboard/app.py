@@ -1,3 +1,5 @@
+from pathlib import Path
+
 
 import streamlit as st
 import pandas as pd
@@ -92,7 +94,7 @@ st.markdown("---")
 # -----------------------------
 try:
 
-    df = pd.read_csv("data/products.csv")
+    df = pd.read_csv(Path(__file__).resolve().parents[1] / "data" / "products.csv")
 
 except Exception as e:
 
