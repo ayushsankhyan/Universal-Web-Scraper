@@ -1,5 +1,7 @@
-requests
-beautifulsoup4
-streamlit
-pandas
-plotly
+requests==2.34.2
+beautifulsoup4==4.15.0
+streamlit==1.68.0
+pandas==3.1.2
+plotly==7.2.0
+psycopg[binary]==3.3.10
+scrapy==2.20.0

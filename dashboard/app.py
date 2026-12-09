@@ -1,3 +1,5 @@
+from pathlib import Path
+
 
 import streamlit as st
 import pandas as pd
@@ -92,7 +94,7 @@ st.markdown("---")
 # -----------------------------
 try:
 
-    df = pd.read_csv("data/products.csv")
+    df = pd.read_csv(Path(__file__).resolve().parents[1] / "data" / "products.csv")
 
 except Exception as e:
 
@@ -215,7 +217,7 @@ fig = px.histogram(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 # -----------------------------
@@ -225,7 +227,7 @@ st.subheader("📋 Product Records")
 
 st.dataframe(
     df,
-    use_container_width=True
+    width="stretch"
 )
 
 # -----------------------------
@@ -266,6 +268,6 @@ summary = pd.DataFrame({
 
 st.dataframe(
     summary,
-    use_container_width=True
+    width="stretch"
 )
 

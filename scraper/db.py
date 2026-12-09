@@ -1,22 +1,10 @@
-import psycopg2
+import os
 
-
-DB_CONFIG = {
-    "host": "localhost",
-    "database": "scraper_db",
-    "user": "postgres",
-    "password": "12345"
-}
+import psycopg
 
 
 def get_connection():
-
-    return psycopg2.connect(
-        host=DB_CONFIG["host"],
-        database=DB_CONFIG["database"],
-        user=DB_CONFIG["user"],
-        password=DB_CONFIG["password"]
-    )
+    return psycopg.connect(os.environ["DATABASE_URL"])
 
 
 def create_table():
