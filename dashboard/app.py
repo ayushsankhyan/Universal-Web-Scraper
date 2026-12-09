@@ -217,7 +217,7 @@ fig = px.histogram(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 # -----------------------------
@@ -227,7 +227,7 @@ st.subheader("📋 Product Records")
 
 st.dataframe(
     df,
-    use_container_width=True
+    width="stretch"
 )
 
 # -----------------------------
@@ -268,6 +268,6 @@ summary = pd.DataFrame({
 
 st.dataframe(
     summary,
-    use_container_width=True
+    width="stretch"
 )
 
